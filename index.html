@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>law assurance</title>
+  <meta name="description" content="Assurance moderne pour particuliers et professionnels." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <span class="brand-mark">L</span>
+        <span class="brand-name">law</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#offres">Offres</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn btn-primary" href="#contact">Demander un devis</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Protégez l'essentiel avec <span class="accent">law</span></h1>
+          <p class="lead">
+            Assurance claire, accompagnement humain et tarifs adaptés.
+            Pour votre maison, votre santé, votre véhicule et votre avenir.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#offres">Voir les offres</a>
+            <a class="btn btn-ghost" href="#services">Nos services</a>
+          </div>
+
+          <div class="trust">
+            <div class="trust-item">
+              <div class="trust-icon">⚡</div>
+              <div>
+                <strong>Réponse rapide</strong>
+                <span>en 24-48h</span>
+              </div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon">🛡️</div>
+              <div>
+                <strong>Garanties flexibles</strong>
+                <span>selon vos besoins</span>
+              </div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon">🤝</div>
+              <div>
+                <strong>Accompagnement</strong>
+                <span>tout au long</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-hidden="true">
+          <div class="card-top">
+            <p class="card-tag">DEVIS EN LIGNE</p>
+            <h2>Simulez votre assurance</h2>
+            <p class="muted">Choisissez un type de contrat et demandez une estimation.</p>
+          </div>
+
+          <div class="fake-form">
+            <label for="type">Type</label>
+            <select id="type" name="type">
+              <option>Assurance habitation</option>
+              <option>Assurance auto</option>
+              <option>Assurance santé</option>
+              <option>Assurance pro</option>
+            </select>
+
+            <label for="budget">Budget mensuel (approx.)</label>
+            <input id="budget" name="budget" type="number" min="0" placeholder="ex: 25" />
+
+            <label for="zip">Code postal</label>
+            <input id="zip" name="zip" type="text" placeholder="ex: 75000" />
+
+            <button class="btn btn-primary full" type="button">Demander une estimation</button>
+
+            <p class="form-note">
+              En continuant, vous acceptez nos conditions.
+              (Design seulement — aucun traitement.)
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bg"></div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">Nos services</h2>
+        <p class="section-subtitle">
+          Une offre adaptée à la vie réelle : simple, complète et compréhensible.
+        </p>
+
+        <div class="grid grid-3">
+          <article class="service">
+            <div class="service-icon">🏠</div>
+            <h3>Habitation</h3>
+            <p>
+              Vol, dégâts des eaux, incendie, responsabilité civile.
+              Protégez votre foyer.
+            </p>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">🚗</div>
+            <h3>Auto</h3>
+            <p>
+              Tous risques, tiers, assistance et protection du conducteur.
+              Roulez sereinement.
+            </p>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">🩺</div>
+            <h3>Santé</h3>
+            <p>
+              Complémentaire santé, prévention, remboursements.
+              Prenez soin de vous.
+            </p>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">💼</div>
+            <h3>Professionnels</h3>
+            <p>
+              Responsabilité, flotte, locaux, protection juridique.
+              Sécurisez votre activité.
+            </p>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">🧾</div>
+            <h3>Prévoyance</h3>
+            <p>
+              Anticipez les imprévus avec des garanties ajustées à vos objectifs.
+            </p>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">🌍</div>
+            <h3>Voyage</h3>
+            <p>
+              Assistance, rapatriement, couverture à l'étranger.
+              Partez léger.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="offres" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Nos offres</h2>
+        <p class="section-subtitle">Trois niveaux pour répondre à votre budget et vos priorités.</p>
+
+        <div class="grid grid-3">
+          <article class="plan">
+            <h3>Essentiel</h3>
+            <div class="price">
+              <span class="currency">€</span>
+              <span class="amount">19</span>
+              <span class="per">/mois</span>
+            </div>
+            <ul class="list">
+              <li>Couverture de base</li>
+              <li>Assistance standard</li>
+              <li>Support par email</li>
+              <li class="muted">Sans options</li>
+            </ul>
+            <a class="btn btn-ghost full" href="#contact">Choisir Essentiel</a>
+          </article>
+
+          <article class="plan plan-featured">
+            <div class="badge">Recommandé</div>
+            <h3>Confort</h3>
+            <div class="price">
+              <span class="currency">€</span>
+              <span class="amount">39</span>
+              <span class="per">/mois</span>
+            </div>
+            <ul class="list">
+              <li>Couverture renforcée</li>
+              <li>Assistance étendue</li>
+              <li>Support prioritaire</li>
+              <li>Options personnalisées</li>
+            </ul>
+            <a class="btn btn-primary full" href="#contact">Choisir Confort</a>
+          </article>
+
+          <article class="plan">
+            <h3>Premium</h3>
+            <div class="price">
+              <span class="currency">€</span>
+              <span class="amount">69</span>
+              <span class="per">/mois</span>
+            </div>
+            <ul class="list">
+              <li>Garantie complète</li>
+              <li>Assistance premium</li>
+              <li>Conseiller dédié</li>
+              <li>Assistance internationale</li>
+            </ul>
+            <a class="btn btn-ghost full" href="#contact">Choisir Premium</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="apropos" class="section">
+      <div class="container about">
+        <div class="about-copy">
+          <h2 class="section-title" style="margin:0;">Pourquoi law ?</h2>
+          <p class="section-subtitle" style="margin-top:8px;">
+            Notre objectif : rendre l'assurance facile à comprendre et efficace en cas de besoin.
+          </p>
+
+          <div class="about-points">
+            <div class="point">
+              <div class="point-icon">✅</div>
+              <div>
+                <strong>Transparence</strong>
+                <p>Des garanties lisibles et des explications simples.</p>
+              </div>
+            </div>
+            <div class="point">
+              <div class="point-icon">📞</div>
+              <div>
+                <strong>Humain</strong>
+                <p>Un accompagnement avant, pendant et après.</p>
+              </div>
+            </div>
+            <div class="point">
+              <div class="point-icon">📍</div>
+              <div>
+                <strong>Proche de vous</strong>
+                <p>Adaptez votre contrat selon votre situation locale.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual" aria-hidden="true">
+          <div class="glass">
+            <h3>Chiffres (exemple)</h3>
+            <div class="stats">
+              <div class="stat">
+                <div class="stat-num">4.8</div>
+                <div class="stat-label">Satisfaction</div>
+              </div>
+              <div class="stat">
+                <div class="stat-num">+1200</div>
+                <div class="stat-label">Clients</div>
+              </div>
+              <div class="stat">
+                <div class="stat-num">24-48h</div>
+                <div class="stat-label">Délais</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-subtitle">Une question ? Demandez un devis. (Design HTML/CSS uniquement.)</p>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Coordonnées</h3>
+            <p class="muted">Exemple : remplacez par vos informations.</p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <span class="contact-ico">📍</span>
+                <div>
+                  <strong>Adresse</strong>
+                  <div>12 rue de la Paix, 75000 Dakar</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-ico">📞</span>
+                <div>
+                  <strong>Téléphone</strong>
+                  <div>+221 33 450 12 0X</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-ico">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <div>contact@law-assurance.fr</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-note">
+              <span class="dot"></span>
+              Réponse sous 24-48h ouvrées.
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <h3>Demander un devis</h3>
+
+            <div class="fields">
+              <label>
+                Nom
+                <input type="text" placeholder="Votre nom" />
+              </label>
+
+              <label>
+                Email
+                <input type="email" placeholder="vous@exemple.com" />
+              </label>
+
+              <label>
+                Téléphone
+                <input type="tel" placeholder="+33 ..." />
+              </label>
+
+              <label class="full">
+                Type de contrat
+                <select>
+                  <option>Habitation</option>
+                  <option>Auto</option>
+                  <option>Santé</option>
+                  <option>Professionnel</option>
+                </select>
+              </label>
+
+              <label class="full">
+                Message
+                <textarea rows="5" placeholder="Décrivez votre besoin..."></textarea>
+              </label>
+            </div>
+
+            <button class="btn btn-primary full" type="button">Envoyer (exemple)</button>
+            <p class="form-note">
+              Aucun envoi réel (HTML/CSS seulement).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> law assurance. Tous droits réservés.</p>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#offres">Offres</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
